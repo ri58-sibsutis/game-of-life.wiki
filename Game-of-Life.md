@@ -45,7 +45,7 @@
 
      2. Game #2 [Glider]
 
-     3. Game #3 [x]
+     3. Game #3 [Eyes]
 
      4. Exit
 
